@@ -80,6 +80,17 @@ def list_files(folder_id):
     return results.get("files", [])
 
 
+@app.route("/")
+def index():
+    return (
+        "<!DOCTYPE html>"
+        "<html lang=\"en\">"
+        "<head><meta charset=\"utf-8\"><title>Better File Search API</title></head>"
+        "<body>Better File Search API</body>"
+        "</html>"
+    )
+
+
 @app.route("/branches")
 def get_branches():
     cache_key = "branches"
